@@ -11,7 +11,7 @@ Wekan is distributed under the [MIT License], allowing anyone to easily work wit
 There are various ways to get started with Wekan:
 
 * you can use the [Sandstorm app demo], 
-* you could [[install|Install-and-Update]] it right away on your own server, or
+* you could [[install|Platforms]] it right away on your own server, or
 * you could look through our [[contributing guidelines|Developer Documentation]]  to get involved in the project.
 
 If you still have questions, check out the [[FAQ]]!
